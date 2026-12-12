@@ -23,6 +23,14 @@ A production Rust MCP server (~1.97 MB binary) that drives **Tinkercad Circuits*
 - **103 automated tests** (89 unit + 3 schema + 10 integration + 1 watermark/ownership), clippy `-D warnings` clean, stdio JSON-RPC pure (logging on stderr only)
 - Ownership watermark: `tk-mcp by ushetazhr` on startup stderr · MIT · `SHA256SUMS.txt` checksummed release assets
 
+### `ascenvy` — [ushetazhr/ascenvy](https://github.com/ushetazhr/ascenvy) · [Live Demo](https://ascenvy.pages.dev)
+
+![Live Demo](https://img.shields.io/badge/Live%20Demo-ascenvy.pages.dev-brightgreen)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Tech](https://img.shields.io/badge/Tech-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)
+
+A no-equipment 5-minute workout web app (static, Cloudflare Pages): searchable movement catalog with per-movement detail pages, timed interactive sessions, editable weekly schedules, a 7-day & class challenge system, local streaks/levels, and a medal wall — all progress stored locally in the browser, no account needed.
+
 ---
 
 ## Tech Stack & Tooling
