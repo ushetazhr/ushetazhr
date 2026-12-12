@@ -40,7 +40,7 @@ A production Rust MCP server (~1.97 MB binary) that drives **Tinkercad Circuits*
 ## GitHub Stats
 
 <div align="left">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ushetazhr&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="ushetazhr GitHub stats" />
+  <img height="160" src="https://streak-stats.demolab.com/?user=ushetazhr&theme=dark&hide_border=true" alt="ushetazhr contribution streak" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ushetazhr&layout=compact&theme=dark&hide_border=true&langs_count=6" alt="ushetazhr top languages" />
 </div>
 
